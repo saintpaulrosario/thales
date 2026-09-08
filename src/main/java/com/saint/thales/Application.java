@@ -2,12 +2,14 @@ package com.saint.thales;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.config.server.EnableConfigServer;
 
 @SpringBootApplication
-public class ThalesApplication {
+@EnableConfigServer
+public class Application {
 
     public static void main(String[] args) {
-        SpringApplication.run(ThalesApplication.class, args);
+        SpringApplication.run(Application.class, args);
     }
 
 }

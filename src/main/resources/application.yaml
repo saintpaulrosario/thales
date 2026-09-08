@@ -1,3 +1,12 @@
 spring:
   application:
     name: thales
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/yourname/config-repository
+          default-label: alpha
+          search-paths:
+            - "{application}"

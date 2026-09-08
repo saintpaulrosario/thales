@@ -1,0 +1,9 @@
+spring:
+    application:
+        name: thales-epsilon
+    cloud:
+        config:
+            server:
+                git:
+                    uri: https://github.com/saintpaulrosario/dan
+                    default-label: epsilon
