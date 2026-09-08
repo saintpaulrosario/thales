@@ -6,7 +6,8 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/yourname/config-repository
+          username: ${GIT_USERNAME}
+          password: ${GIT_TOKEN}
           default-label: alpha
           search-paths:
             - "{application}"
