@@ -5,5 +5,4 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/yourname/config-repository
-          default-label: main
+          default-label: delta

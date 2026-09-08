@@ -5,7 +5,5 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/yourname/config-repository
-          username: kk
-          password: llll
+          uri: https://github.com/saintpaulrosario/dan
           default-label: alpha
