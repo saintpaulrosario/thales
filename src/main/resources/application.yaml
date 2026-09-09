@@ -13,4 +13,7 @@ spring:
           search-paths:
             - "{application}"
 
-server.port: 8088
+    vault:
+      token: TOKEN
+      kv:
+        enabled: true

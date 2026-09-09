@@ -1,0 +1,13 @@
+server.port: 8088
+spring:
+    application:
+        name: thales-epsilon-local
+    cloud:
+        config:
+            server:
+                git:
+                    default-label: epsilon
+
+    vault:
+        uri: http://localhost:8200
+        token: hvs.zAAROm9VI1R4bMGfGIGWiuxZ
