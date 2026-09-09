@@ -7,8 +7,10 @@ spring:
       server:
         git:
           uri: https://github.com/saintpaulrosario/dan
-          username: ${GIT_USERNAME}
-          password: ${GIT_TOKEN}
+          username: saintpaulrosario
+          password: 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
           default-label: alpha
           search-paths:
             - "{application}"
+
+server.port: 8088

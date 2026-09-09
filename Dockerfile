@@ -3,18 +3,22 @@ FROM maven:3.9.11-eclipse-temurin-21 AS build
 
 WORKDIR /app
 
-# Copy Maven configuration first
-COPY settings.xml .
+ARG ARTIFACT
+
 COPY pom.xml .
 
-# Download dependencies
-RUN mvn dependency:go-offline -s settings.xml
+# Download the specified artifact from GitHub Packages
+RUN --mount=type=secret,id=maven_settings,target=/root/.m2/settings.xml \
+    mvn dependency:get \
+        -Dartifact="${ARTIFACT}" \
+        -s /root/.m2/settings.xml
 
-# Copy source
 COPY src ./src
 
 # Build application
-RUN mvn clean package -DskipTests -s settings.xml
+RUN --mount=type=secret,id=maven_settings,target=/root/.m2/settings.xml \
+    mvn clean package -DskipTests \
+    -s /root/.m2/settings.xml
 
 # ---------- Runtime Stage ----------
 FROM eclipse-temurin:21-jre
