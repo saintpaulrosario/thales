@@ -13,7 +13,7 @@ spring:
           search-paths:
             - "{application}"
 
-    vault:
-      token: TOKEN
-      kv:
-        enabled: true
+  vault:
+    token: TOKEN
+    kv:
+      enabled: true

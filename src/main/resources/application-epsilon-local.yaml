@@ -7,7 +7,6 @@ spring:
             server:
                 git:
                     default-label: epsilon
-
     vault:
         uri: http://localhost:8200
-        token: hvs.zAAROm9VI1R4bMGfGIGWiuxZ
+        token: hvs.nfpzC1V0iHBdX4ZExdZz8Ozc

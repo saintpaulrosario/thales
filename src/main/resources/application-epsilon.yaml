@@ -6,6 +6,8 @@ spring:
             server:
                 git:
                     default-label: epsilon
+    config:
+        import: vault://epsilon/git
 
     vault:
         uri: http://localhost:8200
